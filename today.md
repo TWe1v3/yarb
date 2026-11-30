@@ -1,34 +1,28 @@
-# 每日安全资讯（2026-11-29）
+# 每日安全资讯（2026-11-30）
 
 - 奇客Solidot–传递最新科技情报
-  - [图书作者指控英伟达做种盗版电子书](https://www.solidot.org/story?sid=86020)
-  - [前沿 AI 实验室可能找到了 RSA 的弱点](https://www.solidot.org/story?sid=86019)
-  - [能在PC上启动的 Lisp machine 仅 7KB 还带个打方块](https://www.solidot.org/story?sid=86018)
-  - [科学家用海鸟监视关闭 AIS 信号的船只](https://www.solidot.org/story?sid=86016)
-- 黑海洋 - AI工具与技术教程｜免费资源与开发实战
-  - [YOLO：从0到1 游戏视觉推理模型的完整制作流程](https://blog.upx8.com/YOLO-0-1)
-- 皮相
-  - [Scott Aaronson 和最近关于 P=NP 的传言](https://mp.weixin.qq.com/s?__biz=MzI0NDA5MDYyNA==&mid=2648257372&idx=1&sn=fc47b57d3e39406425e53516f7975e3b)
+  - [天文学家在月球表面下发现巨大隧道证据](https://www.solidot.org/story?sid=86022)
+  - [逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持](https://www.solidot.org/story?sid=86021)
+- 我的安全视界观
+  - [AI渗透太强，十余人深夜加班填坑](https://mp.weixin.qq.com/s?__biz=MzI3Njk2OTIzOQ==&mid=2247488314&idx=1&sn=f77d86a36db5bbe920319b2156e6321d)
 - 黑鸟
-  - [Hugging Face三百多万个模型仓库扫描：5个GGUF模型携带木马](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190122&idx=1&sn=152c0bbf2cac561d537296f3073b1af7)
-- 青衣十三楼飞花堂
-  - [NSFOCUS旧友记--quack给我五本《夹缝生长》](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490108&idx=1&sn=6486a216a9a637fa1cdd87209f48863d)
-- 安全研究GoSSIP
-  - [PRISM 2027 征稿通知 | 第二届攻击溯源与智能安全推理研讨会](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502623&idx=1&sn=cbd686bda81b05b88f129502a722e672)
-- 中国信息安全
-  - [中国信息安全测评中心与讯飞数码、星盾智能公司合作成立人工智能安全技术联合创新中心](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268809&idx=1&sn=074c1c3479b07a517854b1691139564f)
-- 看雪学苑
-  - [检测大全：Android 检测对抗源码级实战（配套3大自研工具）](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624657&idx=2&sn=dbce1e15992286f8f4310873235a8e1d)
-  - [安卓root方案APatch SELinux_hide mmap ABI漏洞分析](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624657&idx=1&sn=1414b6655d95ee3d6f624881d5d53838)
+  - [当 AI 公司破产后，聊天记录数据何去何从](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190132&idx=1&sn=eec0b80825cab5e1f765814bf70523ad)
 - 安全圈
-  - [【安全圈】约 37.5GB：全球最大域名注册商 GoDaddy 被爆数据泄露，含薪酬等员工信息](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=3&sn=46634675de8f39447d57e414df66d303)
-  - [【安全圈】美空军云系统遭黑客入侵，大量战术、人事及后勤相关敏感数据或面临安全威胁](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=2&sn=2fe8bfc781ec52cfe9f89a05c440ace1)
-  - [【安全圈】“微软 2026 最大宕机”事件后，Outlook 和 GitHub 再次反馈出现服务故障](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=1&sn=6bf9da482c8a864832eb8b0639faf4fd)
-- 安全分析与研究
-  - [上下文完整性验证与隔离](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497356&idx=1&sn=fb4f0a45b82d49eb1257a28ced134c39)
+  - [【安全圈】黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=3&sn=5485b99eeac2ab6ba513f302c553b4f2)
+  - [【安全圈】电子政务平台 DIGIT 曝出严重 SQL 注入漏洞](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=2&sn=8a01cdd9eb26ba4a0e08e3b376b08566)
+  - [【安全圈】教育系统内鬼出卖3.5万学生信息 黑产链条被斩断](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=1&sn=d9c7979b5b8b4b19ab8ccc7ca2f01724)
+- 安全研究GoSSIP
+  - [ACM CCS 2026 参会小记（番外篇）：从 CCS 会场到荷兰街头](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502667&idx=2&sn=52d5c57058b9ed512bc862d9a3f0cf45)
+  - [广义黎曼猜想会梦到RSA吗](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502667&idx=1&sn=2c80447e7fa7c62a4ff24e4bb31c91dd)
 - 极客公园
-  - [AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117543&idx=1&sn=ac03f5c1a0a62e978167ba2c0c428fa2)
-- OnionSec
-  - [每月 100G 流量用完了](https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&mid=2247486620&idx=1&sn=38cf3ed8a9f40e8893548cda83f39928)
+  - [造物 100 #15｜钓鱼前先让机器人找鱼窝、洗烘消杀一台搞定的洗鞋机器人、手把手教你打高尔夫的 AI 教练](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117564&idx=1&sn=ec3d62c1a638b3e48761e1f0ef9d9488)
+  - [谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653117559&idx=1&sn=96f8f6c4a72174e41b8ef0da516b4b15)
+- 安全行者老霍
+  - [AI 在渗透测试中的使用调查](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247486974&idx=1&sn=86abea92368ac35655ace7c4e7d6891e)
+- 安全分析与研究
+  - [Agent目标劫持对抗性防御](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497357&idx=1&sn=3f161b42f0e108179133f9fd17b452cc)
+- 熵减矩阵
+  - [GunyahVM：骁龙 Linux 平板下的桌面虚拟机应用](https://mp.weixin.qq.com/s?__biz=Mzg2MTc1NDAxMA==&mid=2247485546&idx=1&sn=d60f8891166b333ef9a7d4c713f7fefe)
 - 丁爸 情报分析师的工具箱
-  - [【资料】湾湾军事期刊文献汇总分析报告（26年10月）](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158121&idx=1&sn=b23bac67fcafc1170f255aae18e81fa1)
+  - [【开源报告】印度研究与分析室（R&AW）深度调研报告](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158134&idx=1&sn=856705bb1136feb96b00d529e3decb82)
+  - [【开源报告】印度情报改革深度调研报告](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158126&idx=1&sn=a490aa27a592713dbc8b2b90a87b8cd2)
