@@ -1,33 +1,41 @@
-# 每日安全资讯（2026-12-20）
+# 每日安全资讯（2026-12-21）
 
 - 奇客Solidot–传递最新科技情报
-  - [中国开始允许大学师生合规访问 Google 等网站](https://www.solidot.org/story?sid=86213)
-  - [母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走](https://www.solidot.org/story?sid=86212)
-  - [YouTube 将电视端视频队列功能设为付费会员专用](https://www.solidot.org/story?sid=86211)
-  - [一名女性在冬天会进入类冬眠状态](https://www.solidot.org/story?sid=86210)
-- 看雪学苑
-  - [2026首届上海AI+网络安全前沿论坛成功举办！](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625501&idx=1&sn=4ec77a8ab986bf48262478bbd013b772)
-- 黑鸟
-  - [FBI没拼完的碎纸，被大模型拼回近九成](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193034&idx=1&sn=d020205a3b707a6845cab8f09f01061f)
-- 青衣十三楼飞花堂
-  - [今年没有青衣十三楼技术文档的离线版](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490164&idx=1&sn=9fd1c67c3481056d3dc2258e654b9ad9)
-- 安全分析与研究
-  - [企业AIDR建设路径——从MVP到自适应运营的工程化演进](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497383&idx=1&sn=096d06f7f5d9fb9fd986266966830831)
-- 安全学术圈
-  - [2026年度信息网络安全公安部重点实验室开放课题指南](https://mp.weixin.qq.com/s?__biz=MzU5MTM5MTQ2MA==&mid=2247496278&idx=1&sn=daa34cc2c7cb883e9e2b5c9342a202e3)
-- 安全圈
-  - [【安全圈】五款假Meta应用混入App Store：2FA失守，Facebook账号被劫持](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080405&idx=3&sn=b66aa0d623a76b68d34f9cbf7cfdadab)
-  - [【安全圈】假HR约你面试写代码：1Password与币安中招](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080405&idx=2&sn=f28f3e68d89c06b3b1cce8b3dae68fff)
-  - [【安全圈】Win10杀毒引擎自己先崩：老电脑一度近乎裸奔](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080405&idx=1&sn=355a167a0399269f48cd10ce4a45438a)
-- 威胁猎人Threat Hunter
-  - [不改包不写脚本：外设与云手机Agent改写反作弊](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506233&idx=1&sn=bf87080e59c28ed733029e751cf1b906)
-- 极客公园
-  - [「中杯模型」，成为 AI 竞争焦点](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119481&idx=1&sn=d9788ddc6081f51b79abd07abd2e8a0b)
-  - [大疆之外，高秉强、李泽湘 10 年前投的这家「相机公司」，押注了「影像机器人」的另一种可能](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119474&idx=1&sn=762300c63f9abc81543d248681d112b1)
-  - [德勤数据泄漏波及 39 万名员工；追觅突发退出 CES，主办方紧急调整展位；特朗普吐槽 AI 造富：盖一辈子楼不如鼓捣破芯片 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119471&idx=1&sn=42108f14d45cfb361424d36f7ceaf8d1)
+  - [越来越多的欧美男性终身未婚](https://www.solidot.org/story?sid=86216)
+  - [伊朗以暴力和裸露为由禁售 GTA 6](https://www.solidot.org/story?sid=86215)
+  - [大部分 985 高校研究生新生人数超过本科](https://www.solidot.org/story?sid=86214)
+- 黑海洋 - AI工具与技术教程｜免费资源与开发实战
+  - [Meta Muse Glimmer 1.5 30B 开源：本地跑的 Agent 模型，附完整基准核对与 LocModel 部署](https://blog.upx8.com/Meta-Muse-Glimmer-1-5-30B-Agent-LocModel)
+  - [用 DeepSeek 指挥 ChatGPT 干活：DeepSeek Harness（DSH）新手保姆级教程](https://blog.upx8.com/DeepSeek-ChatGPT-DeepSeek-Harness)
+  - [Crit：让 AI 写的代码，像批改作文一样审](https://blog.upx8.com/Crit-AI)
+- 皮相
+  - [2027 年的网络安全 AI 鬼故事](https://mp.weixin.qq.com/s?__biz=MzI0NDA5MDYyNA==&mid=2648257395&idx=1&sn=51766f4df8a7bef8db67a7d74a0d883b)
 - 天黑说嘿话
-  - [IIS2Bleed 在野利用：两款应急处置工具](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486541&idx=1&sn=9b84e1da2f201ae0e3f0babd4718f0d6)
-- 吴鲁加
-  - [2026 年看过的片](https://mp.weixin.qq.com/s?__biz=Mzg5NDY4ODM1MA==&mid=2247486394&idx=1&sn=af37f57829395e9b7a4c5be2022b29b6)
-- OnionSec
-  - [Finding Errors in Mathematics Textbooks](https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&mid=2247486656&idx=1&sn=2356a2be043a4630172f1a1c3cffab6a)
+  - [Chicane：用诱饵拖慢 AI 自动化攻击](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486553&idx=1&sn=86103b9c214a5386ac42e014627616d6)
+- 红日安全
+  - [七款AI黑客奉命入侵AWS，最投入的一个玩了104分钟NetHack](https://mp.weixin.qq.com/s?__biz=MzI4NjEyMDk0MA==&mid=2649852149&idx=1&sn=98843b50425a74935a2427d7a099bd21)
+- 黑鸟
+  - [拒绝摄像头授权后画面照样送达：关于iOS权限绕过漏洞](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193076&idx=2&sn=a567fa9fa078dd682528229315925640)
+  - [欧洲秘密情报网络如何对俄军实施网络破坏](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193076&idx=1&sn=3bbf998ab4932d17aab8c24b5ae70931)
+- 安全研究GoSSIP
+  - [iOS entitlement 2026冬季大赏](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502721&idx=1&sn=82afc064b7f72e8226eb1b55d2ab2f6e)
+- 奶牛安全
+  - [数据泄露情报2026.12.20：美国高等教育790万从业人员分析](https://mp.weixin.qq.com/s?__biz=MzU4NjY0NTExNA==&mid=2247490176&idx=1&sn=254623bcd8051874d2337e717a7b9232)
+- 安全学术圈
+  - [2026年度吴文俊人工智能科学技术奖形式审查结果（网络空间安全领域）](https://mp.weixin.qq.com/s?__biz=MzU5MTM5MTQ2MA==&mid=2247496282&idx=1&sn=039bd4a436e619d32c6cf509f9a962d3)
+- 安全分析与研究
+  - [AI原生威胁全景——从Prompt Injection到Agent攻击链](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497384&idx=1&sn=f68a1b007719fe8595545f8a07839284)
+- 安全圈
+  - [【安全圈】微信零点击漏洞被利用！只发好友申请就能触发](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=3&sn=c5f891b79efa583f2d98fbcf3ff055ff)
+  - [【安全圈】博客园被罚100万！170万篇软文投毒AI语料](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=2&sn=d747a5326ad36b9029e2a5a36692eca2)
+  - [【安全圈】Linux内核爆提权漏洞！普通用户可直接拿到root](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=1&sn=5e5360db1b5e3bb0da15458e1223d377)
+- 极客公园
+  - [安娜档案馆落幕了，它曾是所有大模型的书库](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119510&idx=1&sn=7e5a3c03569f7e8d7be56e087e5ba1f6)
+  - [线性资本王淮对谈李翔：理性交给 AI，最难的决定留给自己](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119502&idx=1&sn=16b5cabcb5188d610877cbad4171f932)
+  - [尊界刹车踏板断裂调查结果公布，江汽集团发表声明致歉；Anthropic 扩大对 Claude 安全限制措施；Kimi 首款 Flash 模型曝光| 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119501&idx=1&sn=3fd8ee66784a39bd61188a2f103c8403)
+- 360数字安全
+  - [北京首个人工智能安全产业园开园，360担任链主企业](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587435&idx=1&sn=9386dd04fa59c9f0809fd19359f7f334)
+- 威胁猎人Threat Hunter
+  - [当系统零漏洞也守不住机密：AI 推理下的新暴露面](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506238&idx=1&sn=bdb7726c1eb9f5c828a2c57872f9dac8)
+- 网安寻路人
+  - [数据产权结构性分置的功能边界：资格配置与供给激励](https://mp.weixin.qq.com/s?__biz=MzIxODM0NDU4MQ==&mid=2247509012&idx=1&sn=d492e98ff0bcffb931f28eec517a53b0)
