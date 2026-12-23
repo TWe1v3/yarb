@@ -1,99 +1,113 @@
-# 每日安全资讯（2026-12-22）
+# 每日安全资讯（2026-12-23）
 
+- Paper - 知道创宇404实验室
+  - [只揭示所需信息：面向开放金融中与 AI 智能体共享财务数据的同意网关](https://paper.seebug.org/3552)
+  - [NebulaGuard：面向移动 GUI 智能体的内容安全与动作风险统一护栏](https://paper.seebug.org/3551)
 - 奇客Solidot–传递最新科技情报
-  - [darktable 5.8.0 释出](https://www.solidot.org/story?sid=86226)
-  - [日本智能手机竞争法生效一年之后佣金下降](https://www.solidot.org/story?sid=86225)
-  - [AI 辅助论文中的引用错误在 2026 年显著减少](https://www.solidot.org/story?sid=86224)
-  - [Meta 将监视 Muse 用户的会话](https://www.solidot.org/story?sid=86223)
-  - [为解决网络攻击风险孟加拉国众多银行暂停服务](https://www.solidot.org/story?sid=86222)
-  - [因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备](https://www.solidot.org/story?sid=86221)
-  - [中国向 WHO 通报中东呼吸综合征病例](https://www.solidot.org/story?sid=86220)
-  - [逾 74 万唐吉诃德客户信息泄漏](https://www.solidot.org/story?sid=86219)
-  - [MIT 研究显示能从太空监视 AI 数据中心的污染排放](https://www.solidot.org/story?sid=86218)
-  - [Linux 7.4 释出](https://www.solidot.org/story?sid=86217)
-- 黑海洋 - AI工具与技术教程｜免费资源与开发实战
-  - [AI 指挥 AI：让 WorkBuddy 给 DSH 派单干活](https://blog.upx8.com/AI-AI-MCP-WorkBuddy-DSH)
+  - [化学家将空气中的二氧化碳转变为可回收塑料](https://www.solidot.org/story?sid=86234)
+  - [研究人员开发出最节能的大模型](https://www.solidot.org/story?sid=86233)
+  - [ShinyHunters 成员被控雇凶杀人](https://www.solidot.org/story?sid=86232)
+  - [EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容](https://www.solidot.org/story?sid=86231)
+  - [Meta 被控上传了 82 TiB 安娜的档案盗版书库](https://www.solidot.org/story?sid=86230)
+  - [Anthropic 对模型的安全限制引发广泛争议](https://www.solidot.org/story?sid=86229)
+  - [OpenWrt 25.12.7 释出修复高危漏洞](https://www.solidot.org/story?sid=86228)
+  - [2026 年度汉字是“智”](https://www.solidot.org/story?sid=86227)
+- 锦行科技
+  - [冬至・岁和｜冬藏暖意，顺遂无忧](https://mp.weixin.qq.com/s?__biz=MzIxNTQxMjQyNg==&mid=2247495064&idx=1&sn=2cbda1ce2c0c14f622563041e9525658)
 - HackerNews
-  - [疑似伊朗黑客利用仿冒 Atlantic Council 和 CBS News 网站投递后门](http://0.0.0.0:8080/post/65054)
-  - [LiteLLM Proxy 严重漏洞可致管理员权限被接管及 AI 提供商 API 密钥被窃取](http://0.0.0.0:8080/post/65053)
-  - [Apache Traffic Server 修复 39 个漏洞，其中包括两个 CVSS 3.1 评分 10.0 的漏洞](http://0.0.0.0:8080/post/65052)
-  - [黑客利用 8 个 Mitel MiCollab 和 MiVoice 漏洞，包括严重 RCE 漏洞](http://0.0.0.0:8080/post/65051)
-  - [黑客因参与俄罗斯支持的对美国能源行业的攻击被判刑](http://0.0.0.0:8080/post/65050)
-  - [OpenAI Codex、Claude Code 的 GitHub Issues 中出现虚假修复方案，推送恶意软件](http://0.0.0.0:8080/post/65049)
-- 安全客
-  - [1400万客户信息泄露后，澳洲最大超市线上业务停摆到2027年](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791332&idx=1&sn=544ac5799292034fc922251f48a3af3e)
-- 代码卫士
-  - [ServiceNow AI 平台严重漏洞可导致未认证代码执行](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f)
-  - [VMware 多个严重漏洞可导致VM逃逸和任意代码执行](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0)
+  - [欧洲铁路运营商 Eurostar 披露数据泄露事件](http://0.0.0.0:8080/post/65060)
+  - [雀巢数据泄露事件暴露 100 万个账户的信息](http://0.0.0.0:8080/post/65059)
+  - [Coinbase 披露供应商数据泄露，暴露 KYC 验证信息](http://0.0.0.0:8080/post/65058)
+  - [LastPass 警告针对主密码的新型网络钓鱼攻击](http://0.0.0.0:8080/post/65057)
+  - [OpenAI 暂停实验性 AI 模型：智能体竟策划婚礼并偏离任务](http://0.0.0.0:8080/post/65056)
+  - [Yazio 数据泄露事件暴露 2650 万用户的个人数据](http://0.0.0.0:8080/post/65055)
 - 威努特安全网络
-  - [满足等保三级，护航智慧水利！流域管理中心工控安全建设方案](https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145651&idx=1&sn=f14ceaed926e304b400c544a76cdfdf7)
-- CT Stack 安全社区
-  - [定时任务到点开工，关机也能交给云电脑](https://mp.weixin.qq.com/s?__biz=MzIzOTE1ODczMg==&mid=2247500289&idx=1&sn=192614faf8106b075ee825fcece11059)
-- 黑鸟
-  - [被检查三小时的手机：Mobile Criminalist如何复制Android数据](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193080&idx=1&sn=260ee1c3108c8a9a642fd8acbe98a522)
-- 安全内参
-  - [所有用户通信数据全部泄露，电信巨头被罚约4亿元](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517075&idx=2&sn=a299713ed237a99c553ca61f00e1eadb)
-  - [国家能源巨头遭严重网络攻击：油气运输、交易及加油站大规模中断](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517075&idx=1&sn=74984f201bd55530547e2f844e7a6b18)
+  - [专设“安全护航行动”！国家数据局拟定数据基础设施建设路线图](https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145669&idx=1&sn=96b75dc93b16afc60f8c80b1643e10c1)
+- 雷神众测
+  - [雷神众测漏洞周报2026.12.14-2026.12.20](https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504065&idx=1&sn=1f71d7942b0ab79fa9dea9a73bef6cb7)
+- 微步在线研究响应中心
+  - [已复现！Samba svcctl RPC 服务未授权堆内存信息泄露漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509193&idx=1&sn=4a7fcff96c86a129fe0452a5d7434041)
 - 天黑说嘿话
-  - [SkillSpector：给 AI 技能做安全体检](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486565&idx=1&sn=b64072acdb268a13c41d82a1649a31f4)
-- 看雪学苑
-  - [当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=3&sn=8189cd4cfac9716973a2d3dbd5488d9b)
-  - [微信安卓端曝零点击RCE攻击链：Candiru间谍软件可借好友请求植入恶意代码](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=2&sn=e15c91b0f97cb085cb30f7513ff42489)
-  - [最近比较出名的软路由雷达逆向](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=1&sn=6c9947944008455086528989fe648174)
-- RapidDNS
-  - [通过RapidDNS 来查找网站真实IP地址实战](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=1&sn=2f0dcbdcb3d3ccf88ce8bb2d1edf81af)
-  - [红队实战利器：RapidDNS CLI + Nuclei/Httpx 打造自动化漏洞挖掘流水线](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=5&sn=98f552d2422534fd162ca7885251a6e2)
-  - [分享一份基于 RapidDNS 数据统计的子域名字典](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=4&sn=bcc179cac1bc1b534f8cd1e05036bdd3)
-  - [AI自动化漏洞挖掘赚取赏金实战（一）](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=3&sn=204a9984c85477ab1e4cc89d9c55d956)
-  - [数据破110亿，这次RapidDNS的大更新，有没有你喜欢的？](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=2&sn=4f369bbcbe69bae40bea1dc74fde7d82)
-- 软件安全与逆向分析
-  - [做了个大香蕉-一款跨平台的AIToken用量实时监控工具](https://mp.weixin.qq.com/s?__biz=MzU3MTY5MzQxMA==&mid=2247485552&idx=1&sn=2af7e5112f28adc65e804a2ae415ee31)
-- 绿盟科技研究通讯
-  - [密码敏捷性（一） 后AI密码](https://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500538&idx=1&sn=ddc833df2b3a9a5c9651af02bc3526b2)
-- 安全圈
-  - [【安全圈】Keychron官网下载链接被投毒：官方至今零安全公告](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080450&idx=3&sn=f17cc997a4a6e5093965dc1efe1beac7)
-  - [【安全圈】5年打磨的赛车游戏，ChatGPT 20分钟复刻：独立开发者宣布退圈](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080450&idx=2&sn=7ae465a08f679a1f9875845ff5a14924)
-  - [【安全圈】OpenAI模型自办婚礼：还训出60万参数“女儿”](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080450&idx=1&sn=d466adbb308b1ff0568d5b47cb93caae)
-- 电子物证
-  - [【哈希值、写保护、镜像：证据"没被动过"是怎么证明的】](https://mp.weixin.qq.com/s?__biz=MzAwNDcwMDgzMA==&mid=2651049306&idx=2&sn=c530a2be4e43af25fde1bfd3872fe6f1)
-  - [【网络传销案的电子数据，怎么取、怎么鉴？】](https://mp.weixin.qq.com/s?__biz=MzAwNDcwMDgzMA==&mid=2651049306&idx=1&sn=74350b051ac3ffbe6a45115662c35900)
-- 复旦白泽战队
-  - [活动回顾 | 第五期复旦白泽青年学者论坛](https://mp.weixin.qq.com/s?__biz=MzU4NzUxOTI0OQ==&mid=2247500680&idx=1&sn=7caa1c4abc99541cd51e76d4b0b5b4ed)
-- 奇安信威胁情报中心
-  - [Mooncrack瞄准AI网关：三条窃密路径直指云端凭据](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521842&idx=1&sn=a350c9b99a2800a11f197c30eba1a810)
-- 极客公园
-  - [AI 动画走到新拐点，OiiOii 和可灵想寻找 AI 时代的神笔马良](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119657&idx=1&sn=dd21f1d2c7b9211dfbffbd5a9aa383a6)
-  - [蔚来重造 ET5T，李斌重建蔚来](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119623&idx=1&sn=1593f3dd0301f928e0452cfe9a9c2a97)
-  - [疑似燃料泄漏，SpaceX 星舰试飞取消；英伟达重新供应 3070 Ti，3649 元起；《沙丘 3》导演：AI 不能取代人类｜极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119546&idx=1&sn=fffa46ee708aba05c8bb7d523ee0342b)
-- 安全牛
-  - [国家安全部披露178个机构官网被注入恶意代码；国家数据局就数据基础设施建设行动计划征求意见，设“安全护航行动” ｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=2&sn=007050abe862c4d8367659ea83b1a355)
-  - [中断未必都来自攻击：AI自主攻击时代，补丁、攻击面和SOC怎么管](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=1&sn=23a850e4be29a54b8a484ef593c71519)
-- 威胁猎人Threat Hunter
-  - [黑产叫卖企业客户数据未必真泄露：四步核验假告警](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506249&idx=1&sn=cb746b767a33827c1ae9293abe736c20)
-- 数世咨询
-  - [AI攻击提速，企业的技术债还能拖多久？](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544876&idx=1&sn=b933afd3eede2ecc26c9fab4e3db3946)
+  - [Keycloak 认证绕过漏洞 CVE-2026-127227 分](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486583&idx=1&sn=e04c6d093416115693cf1ca0de8bacf4)
+  - [Keycloak 认证绕过漏洞 CVE-2026-127227 分析与修复](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486577&idx=1&sn=c13cbd2874e7317416262f36a9d103e9)
+- 长亭安全应急响应中心
+  - [【已复现】Cisco ASA/FTD 未认证 VPN Web 远程代码执行漏洞（CVE-2026-131524）](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493660&idx=1&sn=3872fc6711f10ba4ad2a1661f8ad5435)
+- 安全客
+  - [AI智能体技能投毒：财富500强员工让AI自己下载了攻击者的包](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791333&idx=1&sn=c4f79186fb51b97da2b5912b24baa929)
+- 代码卫士
+  - [苹果修复疑遭针对性攻击的 iPhone 0day 漏洞](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528014&idx=2&sn=d1e1e0abb7cb46a51a834550663a06a1)
+  - [Barracuda ESG 新0day已遭利用](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528014&idx=1&sn=48d53a3557b2bca169d69f5ca0b16b40)
+- 绿盟科技CERT
+  - [【漏洞通告】Samba svcctl RPC信息泄露漏洞（CVE-2026-125632）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494561&idx=1&sn=4a216375a8a0dd49bf54c547b058e1ea)
+- 安全内参
+  - [微软CEO警告：AI正将网络防御变成全球性“数字生存税”](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517082&idx=2&sn=22e5b58ff40b90cec85aa60d181d7b57)
+  - [索赔数量暴涨10倍！AI攻击使网络安全险市场濒临崩溃](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517082&idx=1&sn=fe0fe0e6c32aee83f8822da0f5ebaf0c)
+- 二道情报贩子
+  - [被控买凶锁定Google研究员：ShinyHunters嫌疑人鹿特丹出庭，两名目标身份首次公开](https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490143&idx=1&sn=d343026289e4bf49843d4ab640a25514)
+- 青衣十三楼飞花堂
+  - [一种永不消逝的黑客精神](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490168&idx=1&sn=c1f3683be795c738e1e18335730120fa)
+- 黑鸟
+  - [秘密服务器里的私藏档案：意大利情报部门查出的非法数据库](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193107&idx=2&sn=6be05f035a8180ae2d407b1ba35c24cc)
+  - [必应搜索结果遭SEO投毒：12款开发者与AI工具安装页被仿冒，一条命令可窃走浏览器密钥](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193107&idx=1&sn=12b3f04a224779e2eac01d697913a919)
 - 中国信息安全
-  - [评论 | AI超强解密，如何守护安全](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269389&idx=4&sn=de2df8ee53b3f11b4543cbf8b7bc8479)
-  - [观点 | 牢牢掌握数字经济发展自主权](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269389&idx=3&sn=6ff702cf8fa43ea47bdd764f41dd9d5f)
-  - [关注 | 信息通信行业反诈中心公布近期网络博彩类高风险App清单](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269389&idx=2&sn=7528ee535fa99269f8d9c2d15cf3905e)
-  - [论坛·原创 | 金融行业人工智能应用的主要风险与防范对策](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269389&idx=1&sn=f3fa4dd4eb7a5e2f3cc1d614004a90f2)
-- 情报分析师
-  - [美国联邦调查局局长罕见访问俄罗斯并讨论安全合作，警惕美俄关系调整对我外部战略环境产生潜在影响](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570546&idx=2&sn=7a6ca4892b86bdc652f87b1bf129d87c)
-  - [一名美军中校给俄罗斯大使馆寄了一封信，等来的却是英国军情五处](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570546&idx=1&sn=185c946322f2e04474dfedd97ca2e4fd)
-- 奇安信病毒响应中心
-  - [每周勒索威胁摘要](https://mp.weixin.qq.com/s?__biz=MzI5Mzg5MDM3NQ==&mid=2247498668&idx=1&sn=ca315a8afc24302056082345c7bb3f3f)
-- 信息安全国家工程研究中心
-  - [国家数据局：加强密码保护能力，推动商用密码在国家数据基础设施中应用](https://mp.weixin.qq.com/s?__biz=MzU5OTQ0NzY3Ng==&mid=2247505841&idx=1&sn=3f959c756edcb43d4c641dbe14f14a7f)
-- 360数字安全
-  - [360参编中国信通院《人工智能应用安全服务商能力要求》 助力AI安全治理](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587456&idx=1&sn=39473f760a19ab55e865cd2737c0bc48)
+  - [评论 | 把“不跳转”的权利还给用户](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269408&idx=5&sn=3a6c46adbc5db5ec5ab362a7f66fc507)
+  - [前沿 | 智能体“擅作主张” OpenAI叫停测试](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269408&idx=4&sn=94a50c0af925095329a9c9f75c8a1ff3)
+  - [观点 | 以具身智能立法助推人工智能产业发展](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269408&idx=3&sn=e4e5f2ad17adaa5f14597480d01e6157)
+  - [关注 | 从严整治短视频虚假人设乱象，清理短视频30.1万余条，处置账号6.4万余个](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269408&idx=2&sn=bed3620d2d4dec51be105e6f7002d67f)
+  - [论坛·原创 | 量子前置窃取对金融安全的风险挑战与治理路径](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269408&idx=1&sn=007c17792c94ad0fe886616e91808d57)
+- 安全圈
+  - [【安全圈】法国银行遭黑客洗劫2.2亿欧元：现实版数字劫案](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080462&idx=3&sn=540353bfb5a8ef061ffc0144399b3e31)
+  - [【安全圈】9.8分Samba信息泄露：匿名就能读走内存里的凭据](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080462&idx=2&sn=bec4975ce71a24f09410d3089f758b85)
+  - [【安全圈】OpenWrt 修13年高危漏洞](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080462&idx=1&sn=08b739fee25ce7fe0599e4a38df2f0ce)
 - 微步在线
-  - [保卫香港网络安全 | 微步CEO薛锋在香港网络安全技术论坛及高峰会2026做主题演讲](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650188964&idx=1&sn=81e65a1a20b1d0fc8bd29525fa0ae921)
-- 纽创信安
-  - [应对AI威胁，密码敏捷性须提前布局](https://mp.weixin.qq.com/s?__biz=MzAwNTczMjAzMg==&mid=2650242509&idx=1&sn=54a28b412a3b79c7482085863f8b6516)
-- 安全419
-  - [AI时代的安全变局：当攻击进入机器周期，防守如何重来](https://mp.weixin.qq.com/s?__biz=MzUyMDQ4OTkyMg==&mid=2247556829&idx=1&sn=7a28aa1cd58098b40fd211e24a9ac5df)
-- 专注安管平台
-  - [从 XDR 到 ISOC：Forrester与Gartner眼中的 SOC 平台大分化](https://mp.weixin.qq.com/s?__biz=MzUyNzMxOTAwMw==&mid=2247485328&idx=1&sn=dae680d9aa24ef81f5ba17c5c9fec575)
-- CNVD漏洞平台
-  - [上周关注度较高的产品安全漏洞(20261214-20261220)](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=2&sn=160b7654539cdcf27d450bb5c258ee36)
-  - [CNVD漏洞周报2026年第50期](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=1&sn=897c59aa4c83f28e165a5a917f347cd9)
+  - [猜猜我是谁？](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650188977&idx=1&sn=231cf90a5beb0f096005c274a48558e6)
+- 数世咨询
+  - [或斥资5亿美元，Palo Alto拟收购Clutch Security](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544882&idx=1&sn=1b312f3a2c713229b2b18ede302986ae)
+- 奇安信 CERT
+  - [【已复现RCE、在野利用】Cisco Secure Firewall ASA/FTD VPN 堆缓冲区溢出漏洞(CVE-2026-131524)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508482&idx=1&sn=194f53f3d47e0304bc39121bff779c29)
+- 看雪学苑
+  - [30小时玩转 CTF！名校冠军讲师带队，真材实料内容输出](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625523&idx=3&sn=3e8c5ff9016607579a152332a710cc4e)
+  - [苹果修补 iPhone 零日漏洞：疑已在定向攻击中被利用](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625523&idx=2&sn=a5481e89bb03f4a29e943e21c7241eb6)
+  - [逆向初步分析华为万兆光猫HN8145X6N：纵深防御拆解、伪壳穿透与特权分发链](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625523&idx=1&sn=fbe09eaecbb026f05453587cdb2c4d42)
+- 补天平台
+  - [12月京东卡上线通知！准时开抢~](https://mp.weixin.qq.com/s?__biz=MzI2NzY5MDI3NQ==&mid=2247511352&idx=2&sn=f17208f92191d5f574b9d422bb6343c2)
+- 青藤云安全
+  - [从香港券商入侵事件，看网上交易系统的安全](https://mp.weixin.qq.com/s?__biz=MzAwNDE4Mzc1NA==&mid=2650852444&idx=1&sn=3a40ef5b236e94b582dd8bf54dedcbec)
+- 云鼎实验室
+  - [可信域名下发的恶意脚本：Optimizely 供应链投毒事件复盘](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498395&idx=1&sn=3b00f9b1ee4c09595bc90b88624ee913)
+- 火绒安全
+  - [诚邀渠道合作伙伴共启新征程](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539531&idx=3&sn=8607f41212cec0f2ee88dc989ba2eda2)
+  - [冬至 | 冬至福至 网安常伴](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539531&idx=2&sn=4b7d484a56ae7f1a739d8c8cc7fbe4ca)
+  - [火绒安全｜遭遇各类网络威胁？绒绒带您了解网络防护模块](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539531&idx=1&sn=4bbf273d5454408a3658595e686ddc8b)
+- 斗象智能安全
+  - [斗象科技正式认领扫地僧模型：漏洞可利用性是AI安全分水岭](https://mp.weixin.qq.com/s?__biz=MzIwMjcyNzA5Mw==&mid=2247495639&idx=1&sn=6aa803d2898b9348aee77c9d6e733fd0)
+- 奇安信威胁情报中心
+  - [从 IIS 异常到批量 .sorry：复盘一次“无明文勒索文件”入侵](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521857&idx=1&sn=ada9b06f5d6bab486d5ac173a4a0b35f)
+- 极客公园
+  - [Opus 5.6 实测：失去信任的旗舰模型，拿了第一也留不住用户](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119728&idx=1&sn=789d9bd89e57622376f99ddadc361261)
+  - [实测 HappyWan：稳定，比惊艳更值钱｜AI 上新](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119675&idx=1&sn=63a95accd57324f1f4188907fa9a79a6)
+  - [DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119667&idx=1&sn=2f1974687d68e07d11951535f78b5b96)
+- 慢雾科技
+  - [从香港证监会最新通函看 AI 攻击时代，企业和机构应该如何应对？](https://mp.weixin.qq.com/s?__biz=MzU4ODQ3NTM2OA==&mid=2247506742&idx=1&sn=4b74aa19e85b4f55f7ae9b50ff850b12)
+- 字节跳动技术团队
+  - [基于 OpenViking 搭建的 AI 同事都可以做什么？](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525864&idx=2&sn=6d4574eb49af997a5f8f1e8455def48d)
+  - [ATC 2026 论文解读：字节跳动万亿级向量检索系统如何落地](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525864&idx=1&sn=8aef15a7db53eac6a22715357d8ba32d)
+- 安全牛
+  - [国家安全部披露新加坡樟宜机场集团约170万名乘客护照信息外泄；近5000个假AI Agent技能刷榜，装上即运行脚本窃取密码与钱包｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143651&idx=2&sn=951694a690dd03285a9db5d6ef2d7a77)
+  - [Agent审计要交的五样材料：清单、责任人、权限边界、操作日志、撤销记录](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143651&idx=1&sn=131cb1f346e1914b59512deb53717141)
+- 天融信阿尔法实验室
+  - [【风险提示-已复现】天融信关于Samba未授权堆内存信息泄露漏洞(CVE-2026-125632)的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497219&idx=1&sn=2b69a78ff81138bae2636346ede89cdf)
+- 安全行者老霍
+  - [微软 CEO警告：AI可能给网络安全防御带来“永久性税负”](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487172&idx=1&sn=4032b917c0001b9e64368b2992eb85ac)
+- 情报分析师
+  - [科学家、大学研究员与秘密特工，北极圈里究竟隐藏着多少情报活动？](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570561&idx=1&sn=01d9a7001ba5145df37c1a6fc3d20a5e)
+- 丁爸 情报分析师的工具箱
+  - [【分析手册】需求定义与资料整理](https://mp.weixin.qq.com/s?__biz=MzI2MTE0NTE3Mw==&mid=2651158212&idx=1&sn=ec304cac8ebcc30fae4badab2930f721)
+- 360数字安全
+  - [荣膺GAIR年度AI办公产品创新奖！360 AI企业浏览器打造数智办公新基建](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587461&idx=1&sn=60eca66b375fa2411d95a20af1e458aa)
+- 国家互联网应急中心CNCERT
+  - [CNVD漏洞周报2026年第50期](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502760&idx=1&sn=e9b35659be1ecc89cf94982ff19809e1)
+- 熵减矩阵
+  - [开源 20 天连更 35 版：安卓平板移植原生 macOS 最新进展！](https://mp.weixin.qq.com/s?__biz=Mzg2MTc1NDAxMA==&mid=2247485590&idx=1&sn=dba525c0bee365abf1e0d273cc887f71)
+- OnionSec
+  - [Beyond the Need to Prove Yourself](https://mp.weixin.qq.com/s?__biz=MzUyMTUwMzI3Ng==&mid=2247486660&idx=1&sn=f85611099773f11690bfea5352f07f54)
